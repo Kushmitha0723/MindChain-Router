@@ -1,0 +1,142 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+!env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+.ipynb_checkpoints/
+
+# Build/packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Data & databases
+/data/
+*.db
+*.sqlite
+*.sqlite3
+frontend/*.db
+
+# Node (if used)
+node_modules/
+
+# Docker
+*.pid
+
+# Local test outputs
+provider_model_test_results.json
+working_models_config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+multillm.db
+test_multillm.db
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Docker
+.dockerignore
+
+# OS
+Thumbs.db
